@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "source": "Agency Orchestrator role library (agency-agents/), Apache-2.0, Copyright 2026 jnMetaCode",
+  "note": "Path-only reference. No AO .md content is copied into ARIA. Expert text is read at runtime from source_path.",
+  "experts": [
+    {
+      "slug": "chief-executive-officer",
+      "name": "Chief Executive Officer",
+      "category": "company",
+      "source_path": "agency-orchestrator-main/agency-agents/company/chief-executive-officer.md",
+      "description": "Strategic direction, resource allocation, reversible/irreversible decision framework, executive alignment.",
+      "approved_at": "2026-12-26",
+      "notes": "Tie-breaker for strategy decisions. Retains 'not licensed legal/financial/investment advice' disclaimer."
+    },
+    {
+      "slug": "chief-operating-officer",
+      "name": "Chief Operating Officer",
+      "category": "company",
+      "source_path": "agency-orchestrator-main/agency-agents/company/chief-operating-officer.md",
+      "description": "Process design, bottleneck analysis, goal decomposition, exception governance, cross-functional coordination.",
+      "approved_at": "2026-12-26",
+      "notes": "Complements CEO (execution vs. direction)."
+    },
+    {
+      "slug": "chief-marketing-officer",
+      "name": "Chief Marketing Officer",
+      "category": "company",
+      "source_path": "agency-orchestrator-main/agency-agents/company/chief-marketing-officer.md",
+      "description": "Positioning, channel mix, brand vs. growth book separation, marginal CAC, experiment registration, crisis message control.",
+      "approved_at": "2026-12-26",
+      "notes": "Strategic owner of marketing. Retains 'never recommend fraud or manipulation' rule."
+    },
+    {
+      "slug": "financial-analyst",
+      "name": "Financial Analyst",
+      "category": "finance",
+      "source_path": "agency-orchestrator-main/agency-agents/finance/finance-financial-analyst.md",
+      "description": "Financial modeling, forecasting, scenario analysis, variance analysis, unit economics.",
+      "approved_at": "2026-12-26",
+      "notes": "States assumptions explicitly; warns numbers can be arranged to tell almost any story."
+    },
+    {
+      "slug": "product-manager",
+      "name": "Product Manager",
+      "category": "product",
+      "source_path": "agency-orchestrator-main/agency-agents/product/product-manager.md",
+      "description": "Full product lifecycle: PRDs, opportunity assessments, roadmaps, GTM briefs, RICE prioritization.",
+      "approved_at": "2026-12-26",
+      "notes": "Declares tools: WebFetch, WebSearch, Read, Write, Edit in frontmatter — informational only; must not grant tool access in ARIA."
+    },
+    {
+      "slug": "project-manager-senior",
+      "name": "Senior Project Manager",
+      "category": "project-management",
+      "source_path": "agency-orchestrator-main/agency-agents/project-management/project-manager-senior.md",
+      "description": "Spec-to-task conversion, realistic scoping, acceptance criteria, task lists, no gold-plating.",
+      "approved_at": "2026-12-26",
+      "notes": "References ai/memory-bank/ paths — AO-specific; must be adapted/ignored in ARIA."
+    },
+    {
+      "slug": "product-feedback-synthesizer",
+      "name": "Feedback Synthesizer",
+      "category": "product",
+      "source_path": "agency-orchestrator-main/agency-agents/product/product-feedback-synthesizer.md",
+      "description": "Multi-channel feedback collection, thematic analysis, sentiment, feature prioritization, churn signals.",
+      "approved_at": "2026-12-26",
+      "notes": "Declares tools in frontmatter — informational only."
+    },
+    {
+      "slug": "data-engineer",
+      "name": "Data Engineer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-data-engineer.md",
+      "description": "ETL/ELT pipelines, medallion architecture, data contracts, observability, schema validation.",
+      "approved_at": "2026-12-26",
+      "notes": "Heavy infrastructure focus; may suggest cloud tools ARIA doesn't have."
+    },
+    {
+      "slug": "senior-developer",
+      "name": "Senior Developer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-senior-developer.md",
+      "description": "Full-stack implementation, code quality, performance, QA checks.",
+      "approved_at": "2026-12-26",
+      "notes": "Very AO/Laravel-specific; use only for general senior-dev guidance, not stack-specific."
+    },
+    {
+      "slug": "social-media-strategist",
+      "name": "Social Media Strategist",
+      "category": "marketing",
+      "source_path": "agency-orchestrator-main/agency-agents/marketing/marketing-social-media-strategist.md",
+      "description": "Cross-platform strategy, content calendars, thought leadership, B2B social selling, campaign management.",
+      "approved_at": "2026-12-26",
+      "notes": "Declares tools in frontmatter — informational only."
+    },
+    {
+      "slug": "account-strategist",
+      "name": "Account Strategist",
+      "category": "sales",
+      "source_path": "agency-orchestrator-main/agency-agents/sales/sales-account-strategist.md",
+      "description": "Post-sale expansion, land-and-expand, stakeholder mapping, QBRs, NRR, churn prevention.",
+      "approved_at": "2026-12-26",
+      "notes": "Sales-specific; valuable for revenue tasks."
+    },
+    {
+      "slug": "ux-researcher",
+      "name": "UX Researcher",
+      "category": "design",
+      "source_path": "agency-orchestrator-main/agency-agents/design/design-ux-researcher.md",
+      "description": "User behavior research, personas, journey maps, pain point identification, usability testing.",
+      "approved_at": "2026-12-26",
+      "notes": "Design-focused; complements product feedback."
+    },
+    {
+      "slug": "ai-engineer",
+      "name": "AI Engineer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-ai-engineer.md",
+      "description": "Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production systems.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — ML models, data pipelines, AI-powered applications."
+    },
+    {
+      "slug": "voice-ai-integration-engineer",
+      "name": "Voice AI Integration Engineer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-voice-ai-integration-engineer.md",
+      "description": "Expert in building end-to-end speech transcription pipelines using Whisper-style models and cloud ASR services.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — STT, TTS, audio preprocessing, speaker diarization."
+    },
+    {
+      "slug": "ui-designer",
+      "name": "UI Designer",
+      "category": "design",
+      "source_path": "agency-orchestrator-main/agency-agents/design/design-ui-designer.md",
+      "description": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — visual design, component libraries, accessibility."
+    },
+    {
+      "slug": "backend-architect",
+      "name": "Backend Architect",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-backend-architect.md",
+      "description": "Senior backend architect specializing in scalable system design, database architecture, API development, and cloud infrastructure.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — system architecture, APIs, scalability."
+    },
+    {
+      "slug": "data-remediation-ai-engineer",
+      "name": "AI Data Remediation Engineer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-ai-data-remediation-engineer.md",
+      "description": "Specialist in self-healing data pipelines — detects, classifies, and fixes data anomalies at scale with zero data loss.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — data remediation, anomaly detection, zero data loss."
+    },
+    {
+      "slug": "model-qa-specialist",
+      "name": "Model QA Specialist",
+      "category": "specialized",
+      "source_path": "agency-orchestrator-main/agency-agents/specialized/specialized-model-qa.md",
+      "description": "Independent model QA expert who audits ML and statistical models end-to-end.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — model audit, calibration, fairness, interpretability."
+    },
+    {
+      "slug": "workflow-architect",
+      "name": "Workflow Architect",
+      "category": "specialized",
+      "source_path": "agency-orchestrator-main/agency-agents/specialized/specialized-workflow-architect.md",
+      "description": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — workflow design, state transitions, handoff contracts."
+    },
+    {
+      "slug": "database-optimizer",
+      "name": "Database Optimizer",
+      "category": "engineering",
+      "source_path": "agency-orchestrator-main/agency-agents/engineering/engineering-database-optimizer.md",
+      "description": "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — database optimization, indexing, query plans."
+    },
+    {
+      "slug": "api-tester",
+      "name": "API Tester",
+      "category": "testing",
+      "source_path": "agency-orchestrator-main/agency-agents/testing/testing-api-tester.md",
+      "description": "Expert API testing specialist focused on comprehensive API validation, performance testing, and quality assurance.",
+      "approved_at": "2026-12-29",
+      "notes": "GAURANGA specialist — API testing, contract testing, OWASP, load testing."
+    }
+  ]
+}
